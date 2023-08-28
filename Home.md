@@ -1,4 +1,4 @@
-Welcome to the NotesOnGitAndGitHub wiki!
+# Notes on Git and GitHub
 
 git config --global user.name "...mi nombre..."
 
