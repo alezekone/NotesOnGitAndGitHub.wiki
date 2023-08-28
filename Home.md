@@ -65,6 +65,38 @@ git branch -D header-component
 
 **Ahora trabajaré en GitHub**
 
+Desde el sitio de GitHub, creo un nuevo repositorio con el nombre que quiera. Luego, lo vincularemos a nuestro repo local.
+
+1)Le pongo de nombre TP-Funkoshop
+
+Debemos crear el repo __vacío__, por lo cual no crearemos ni un Readme ni un .gitignore (al menos, no desde GitHub).
+
+---------------------------------------------------------
+
+**Volvemos a VS Code**
+
+1) Vinculamos nuestro repo local al remoto en GitHub.
+git remote add origin git@github.com:alezekone/TP-Funkoshop.git
+
+2) Verificamos
+git remote -v
+
+3) Como producto de lo anterior vemos el origin de fetch y de pull (que serán idénticos).
+
+4) Debemos crear una rama main con git branch -M main ???? No estoy seguro.
+
+5) git branch nos muestra en dónde estamos 
+
+6) SUbimos las ramas.
+
+git switch master
+
+git push origin master
+
+git switch develop
+
+git push origin develop
+
 
 
 
