@@ -21,9 +21,13 @@ Acá deberíamos crear otra rama (develop) para trabajar en una rama de desarrol
 
 
 
-`touch index.html`
+touch index.html
 
-`git add index.html  (o git add .)`
+git add index.html  (o git add .)
+
+git commmit -m "Este es un commit."
+
+
 
 
 
