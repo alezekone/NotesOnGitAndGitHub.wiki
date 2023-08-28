@@ -17,6 +17,8 @@ git init
 
 (acá ya podría hacer un config local para este proyecto)
 
+Acá deberíamos crear otra rama (develop) para trabajar en una rama de desarrollo, en vez de hacerlo directamente sobre main (o master).
+
 touch index.html
 
 
