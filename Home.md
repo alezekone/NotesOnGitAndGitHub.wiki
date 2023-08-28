@@ -11,7 +11,7 @@ git config --globar user.email
 
 ------------------------------------------
 
-**En mi carpeta de proyecto:**
+**Trabajo en mi carpeta de proyecto, no en GitHub**
 
 git init
 
@@ -19,7 +19,11 @@ git init
 
 Acá deberíamos crear otra rama (develop) para trabajar en una rama de desarrollo, en vez de hacerlo directamente sobre main (o master).
 
-touch index.html
+
+
+`touch index.html`
+
+`git add index.html  (o git add .)`
 
 
 
