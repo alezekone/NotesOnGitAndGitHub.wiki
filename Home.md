@@ -9,7 +9,7 @@ Para verificar lo anterior:
 git config --global user.name
 git config --globar user.email
 
-------------------------------------------
+---------------------------------------------------------
 
 **Trabajo en mi carpeta de proyecto, no en GitHub**
 
@@ -27,7 +27,7 @@ git add index.html  (o git add .)
 
 git commmit -m "Este es un commit."
 
--------------------
+---------------------------------------------------------
 
 1) Creo una rama
 
@@ -61,7 +61,7 @@ git merge header-component.
 
 git branch -D header-component
 
-------------------------------------------
+---------------------------------------------------------
 
 **Ahora trabajaré en GitHub**
 
