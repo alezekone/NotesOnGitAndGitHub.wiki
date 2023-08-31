@@ -79,7 +79,7 @@ Debemos crear el repo __vacío__, por lo cual no crearemos ni un Readme ni un .g
 git remote add origin git@github.com:alezekone/TP-Funkoshop.git
 
 2) Verificamos
-git remote -v
+`git remote -v`
 
 3) Como producto de lo anterior vemos el origin de fetch y de pull (que serán idénticos).
 
