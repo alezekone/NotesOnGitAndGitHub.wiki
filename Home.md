@@ -157,10 +157,9 @@ La idea de esta prueba es la siguiente:
         6.2 git commit   ---> Ok
         6.3 git pull     ---> CONFLICT
 
-`CONFLICT (modify/delete): pages/pagina1.txt deleted in HEAD and modified in 2fd74b920506e0c1a6ceab19b39e98bdd93d5125. Version 2fd74b920506e0c1a6ceab19b39e98bdd93d5125 of pages/pagina1.txt left in tree.`
-`CONFLICT (modify/delete): pages/pagina3.txt deleted in HEAD and modified in 2fd74b920506e0c1a6ceab19b39e98bdd93d5125. Version 2fd74b920506e0c1a6ceab19b39e98bdd93d5125 of pages/pagina3.txt left in tree.`
-`Automatic merge failed; fix conflicts and then commit the result.`
-
+> CONFLICT (modify/delete): pages/pagina1.txt deleted in HEAD and modified in 2fd74b920506e0c1a6ceab19b39e98bdd93d5125. Version 2fd74b920506e0c1a6ceab19b39e98bdd93d5125 of pages/pagina1.txt left in tree.
+> CONFLICT (modify/delete): pages/pagina3.txt deleted in HEAD and modified in 2fd74b920506e0c1a6ceab19b39e98bdd93d5125. Version 2fd74b920506e0c1a6ceab19b39e98bdd93d5125 of pages/pagina3.txt left in tree.
+> Automatic merge failed; fix conflicts and then commit the result.
 
         6.4 git push     ---> Bueno, todavía no es posible hacer el push, porque ni siquiera me deja hacer el pull, según vemos en el mensaje anterior !!! Es significativo mencionar que al hacer el push, ahora tengo en el working directory pages/pagina1.txt y pages/pagina3.txt, esto agragado a lo que tenía al momento de iniciar el intento de pul. Además, en el archivo .git/MERGE_MSG se lee lo siguiente:
 
