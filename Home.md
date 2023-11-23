@@ -116,6 +116,19 @@ El siguiente [artículo de FreeCodeCamp](https://www.freecodecamp.org/espanol/ne
 
 Muy intersante es también la [documentación oficial](https://git-scm.com/docs/git-switch), en donde se lee: "Switch to a specified branch. The working tree and the index are updated to match the branch. All new commits will be added to the tip of this branch."
 
+-----------------------------------------------------
 
+## Convenciones para nombrar ramas
+
+Para conocer las convenciones, googlear "git flow naming".
+Un link super interesante sería [este](https://leanpub.com/git-flow/read), que muestra un gráfico muy, pero muy bueno.
+
+Las convenciones serán del tipo:
+bugfix/rama_blabla   --> para arreglar un bug en la rama developer.
+hotfix/rama_blabla   --> para arreglar un bug en la rama master (o main).
+feature/rama_blabla   --> para agregar una nueva funcionalidad.
+test/rama_blabla   --> para los tests (auun no me queda del todo claro).
+
+De la rama master (o main) dice que es una rama protegida. De la rama develop, dice que es una rama semi-protegida.
 
 
