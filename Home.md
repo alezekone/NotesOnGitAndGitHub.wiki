@@ -112,6 +112,8 @@ Y qué diferencia hay con "git switch" ???
 
 Con "git checkout SHA"  (Con SHA quiero decir el SHA de un punto en el historial del git) cambiamos a un punto cualquiera en el historial (commit) de git, es decir, que nos solo nos permite movernos a otra rama, sino a cualquier commit !!!
 
+El siguiente [artículo de FreeCodeCamp](https://www.freecodecamp.org/espanol/news/git-switch-branch-como-cambiar-la-rama-en-git/), especialmente a partir del título "¿Qué es un estado HEAD separada?".
+
 
 
 
