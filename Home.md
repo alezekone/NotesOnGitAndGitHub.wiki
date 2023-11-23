@@ -151,7 +151,8 @@ La idea de esta prueba es la siguiente:
         git mv pages public_html/pages
         git mv css public_html/css
         git mv js public_html/js
-5.- 
+5.- Ahora, el usuario 1 cambia el contenido del archivo pages/pagina1.txt y pages/pagina3.txt. Luego, hace un commit y un push.
+
 
 
 
