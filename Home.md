@@ -147,7 +147,11 @@ La idea de esta prueba es la siguiente:
         readme.md
 2.- El usuario 2 clona este repo. Ahora ambos usuarios tienen el mismo contenido.
 3.- El usuario 1 modifica -en su working directory- el contenido del archivo pages/pagina1.txt. NO hace push.
-4.- El usuario 2 crea -en su working directory- la carpeta "public_html" y, luego, -_utilizando **"git mv"**_- mueve los directorios "pages", "js" y "css" a la carpeta recién creada. NO hace push. Entonces, git mv pages public_html/public (y lo mismo para pages y js).
+4.- El usuario 2 crea -en su working directory- la carpeta "public_html" y, luego, -_utilizando **"git mv"**_- mueve los directorios "pages", "js" y "css" a la carpeta recién creada. NO hace push. Entonces hacemos:
+        git mv pages public_html/pages
+        git mv css public_html/css
+        git mv js public_html/js
+5.- 
 
 
 
