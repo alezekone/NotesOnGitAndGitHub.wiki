@@ -162,11 +162,11 @@ La idea de esta prueba es la siguiente:
         Version 2fd74b920506e0c1a6ceab19b39e98bdd93d5125 of pages/pagina3.txt left in tree.
             Automatic merge failed; fix conflicts and then commit the result.
         6.4 git push     ---> Bueno, todavía no es posible hacer el push, porque ni siquiera me deja hacer el pull, según vemos en el mensaje anterior !!! Es significativo mencionar que al hacer el push, ahora tengo en el working directory pages/pagina1.txt y pages/pagina3.txt, esto agragado a lo que tenía al momento de iniciar el intento de pul. Además, en el archivo .git/MERGE_MSG se lee lo siguiente:
-        Merge branch 'main' of https://github.com/alezekone/NotesOnGitAndGitHub
+        "Merge branch 'main' of https://github.com/alezekone/NotesOnGitAndGitHub"
         
-        # Conflicts:
-        #	pages/pagina1.txt
-        #	pages/pagina3.txt
+        "# Conflicts:"
+        "#	pages/pagina1.txt"
+        "#	pages/pagina3.txt"
 
         
 
