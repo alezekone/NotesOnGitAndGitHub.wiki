@@ -131,4 +131,20 @@ test/rama_blabla   --> para los tests (auun no me queda del todo claro).
 
 De la rama master (o main) dice que es una rama protegida. De la rama develop, dice que es una rama semi-protegida.
 
+-----------------------------------------------------
+
+## Prueba 2023.11.23 - Cambios en estructura de directorios mediante movimiento
+
+La idea de esta prueba es la siguiente:
+1.- El usuario 1 crear una estructura de directorio con archivos así:
+        index.html
+        css/estilos.txt (sí, sí, ".txt", no importa, es una prueba)
+        js/indexjs.txt
+        pages/pagina1.txt
+        pages/pagina2.txt
+        pages/pagina3.txt
+        readme.md
+2.- El usuario 2 clona este repo.
+
+
 
