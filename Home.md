@@ -97,7 +97,18 @@ git switch develop
 
 git push origin develop
 
+---------------------------------------------------------
 
+## Para crear y movernos a otra rama
+
+Creamos la rama _nombre_de_rama_ y nos ubicamos en ella para trabajar:
+git checkout -b nombre_de_rama
+
+Una alternativa a lo anterior, pero en dos pasos, sería:
+git branch nombre_de_rama      // Con esto creo la rama nueva.
+git checkout nombre_de_rama    // Con esto me muevo a la nueva rama.
+
+Y qué diferencia hay con "git switch" ???
 
 
 
