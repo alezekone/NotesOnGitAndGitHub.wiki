@@ -164,13 +164,14 @@ La idea de esta prueba es la siguiente:
 
         6.4 git push     ---> Bueno, todavía no es posible hacer el push, porque ni siquiera me deja hacer el pull, según vemos en el mensaje anterior !!! Es significativo mencionar que al hacer el push, ahora tengo en el working directory pages/pagina1.txt y pages/pagina3.txt, esto agragado a lo que tenía al momento de iniciar el intento de pul. Además, en el archivo .git/MERGE_MSG se lee lo siguiente:
 
-```
+`
         Merge branch 'main' of https://github.com/alezekone/NotesOnGitAndGitHub
         
         # Conflicts:
         #	pages/pagina1.txt
         #	pages/pagina3.txt
-```
+`
+
         
 
 
