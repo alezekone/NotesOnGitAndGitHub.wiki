@@ -114,9 +114,7 @@ Con "git checkout SHA"  (Con SHA quiero decir el SHA de un punto en el historial
 
 El siguiente [artículo de FreeCodeCamp](https://www.freecodecamp.org/espanol/news/git-switch-branch-como-cambiar-la-rama-en-git/), especialmente a partir del título "¿Qué es un estado HEAD separada?".
 
-Muy intersante es también la [documentación oficial](https://git-scm.com/docs/git-switch).
-
-Switch to a specified branch. The working tree and the index are updated to match the branch. All new commits will be added to the tip of this branch.
+Muy intersante es también la [documentación oficial](https://git-scm.com/docs/git-switch), en donde se lee: "Switch to a specified branch. The working tree and the index are updated to match the branch. All new commits will be added to the tip of this branch."
 
 
 
