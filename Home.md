@@ -110,7 +110,7 @@ git checkout nombre_de_rama    // Con esto me muevo a la nueva rama.
 
 Y qué diferencia hay con "git switch" ???
 
-Con "git checkout SHA"  (Con SHA quiero decir el SHA de un punto en el historial del git) cambiamos a un punto cualquiera en el historial de git, es decir, que nos solo nos permite movernos a otra rama, sino a cualquier punto !!!
+Con "git checkout SHA"  (Con SHA quiero decir el SHA de un punto en el historial del git) cambiamos a un punto cualquiera en el historial (commit) de git, es decir, que nos solo nos permite movernos a otra rama, sino a cualquier commit !!!
 
 
 
