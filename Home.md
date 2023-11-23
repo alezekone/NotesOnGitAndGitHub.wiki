@@ -144,7 +144,10 @@ La idea de esta prueba es la siguiente:
         pages/pagina2.txt
         pages/pagina3.txt
         readme.md
-2.- El usuario 2 clona este repo.
+2.- El usuario 2 clona este repo. Ahora ambos usuarios tienen el mismo contenido.
+3.- El usuario 1 modifica -en su working directory- el contenido del archivo pages/pagina1.txt. NO hace push.
+4.- El usuario 2 crear -en su working directory- la carpeta "public_html" y -_*utilizando "git rename"*_- mueve los directorios "pages", "js" y "css" a la carpeta recién creada. NO hace push.
+ 
 
 
 
