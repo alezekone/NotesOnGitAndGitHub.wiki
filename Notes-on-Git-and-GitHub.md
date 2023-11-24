@@ -134,23 +134,23 @@ De la rama master (o main) dice que es una rama protegida. De la rama develop, d
 -----------------------------------------------------
 
 ## Prueba 2023.11.23 - Cambios en estructura de directorios mediante movimiento
-Es interesante leer [este](https://docs.github.com/es/repositories/working-with-files/managing-files/moving-a-file-to-a-new-location) link y también [este](https://docs.github.com/es/repositories/working-with-files/managing-files/renaming-a-file) de la documentación oficial de GitHub. Utilizaré **"git mv"**.
+Es interesante leer [este](https://docs.github.com/es/repositories/working-with-files/managing-files/moving-a-file-to-a-new-location) link y también [este](https://docs.github.com/es/repositories/working-with-files/managing-files/renaming-a-file) de la documentación oficial de GitHub. Utilizaré **"git mv"**.  
 
-La idea de esta prueba es la siguiente:
-1.- El usuario 1 crear una estructura de directorio con archivos así:
-        index.html
-        css/estilos.txt (sí, sí, ".txt", no importa, es una prueba)
-        js/indexjs.txt
-        pages/pagina1.txt
-        pages/pagina2.txt
-        pages/pagina3.txt
-        readme.md
-2.- El usuario 2 clona este repo. Ahora ambos usuarios tienen el mismo contenido.
-3.- El usuario 1 modifica -en su working directory- el contenido del archivo pages/pagina1.txt. NO hace push.
-4.- El usuario 2 crea -en su working directory- la carpeta "public_html" y, luego, -_utilizando **"git mv"**_- mueve los directorios "pages", "js" y "css" a la carpeta recién creada. NO hace push. Entonces hacemos:
-        git mv pages public_html/pages
-        git mv css public_html/css
-        git mv js public_html/js
+La idea de esta prueba es la siguiente:  
+1.- El usuario 1 crear una estructura de directorio con archivos así:  
+        index.html  
+        css/estilos.txt (sí, sí, ".txt", no importa, es una prueba)  
+        js/indexjs.txt  
+        pages/pagina1.txt  
+        pages/pagina2.txt  
+        pages/pagina3.txt  
+        readme.md  
+2.- El usuario 2 clona este repo. Ahora ambos usuarios tienen el mismo contenido.  
+3.- El usuario 1 modifica -en su working directory- el contenido del archivo pages/pagina1.txt. NO hace push.  
+4.- El usuario 2 crea -en su working directory- la carpeta "public_html" y, luego, -_utilizando **"git mv"**_- mueve los directorios "pages", "js" y "css" a la carpeta recién creada. NO hace push. Entonces hacemos:  
+        git mv pages public_html/pages  
+        git mv css public_html/css  
+        git mv js public_html/js  
 5.- Ahora, el usuario 1 cambia el contenido del archivo pages/pagina1.txt y pages/pagina3.txt. Luego, hace un commit y un push.  
 6.- Ahora, el usuario 2, que había movido carpetas a public_html, quiere hacer un push con esos cambios al repo. Antes de ello, tendrá que hacer un pull.  
  (y antes de eso, todavía debe hacer un commit con aquellos movimientos y un cambio en el index.html del raíz). Veamos:  
