@@ -188,6 +188,17 @@ git commit -m "Se solucionó el conflicto sumando ambos archivos".
 
 Pienso que la solución podría haber sido que el usuario 1 creara también una carpeta public_html e hiciera un git mv de los archivos en cuestión hacia ella. Luego, seguramente habría también conflictos, pero se solucionan editando el archivo que queda y resolviendo el conflicto en ese lugar. Veré y anotaré solo las conclusiones.  
 
+# Merge & Ramas Locales y Remotas
+
+## Merge en repo local, sin y con Conflicto
+
+[Merge en repo local, sin y con Conflicto](https://www.youtube.com/watch?app=desktop&v=tFr0Vg1q9Eg). Clarito y muy completo.
+
+## Trabajando con Ramas Locales y Remotas
+
+[Ejemplo en YouTube.](https://www.youtube.com/watch?v=0ErDzT_1yNo) Sin dudas habrá mejores, pero al menos este funciona.
+
+
 
 
 
