@@ -151,9 +151,9 @@ La idea de esta prueba es la siguiente:
 3.- El usuario 1 modifica -en su working directory- el contenido del archivo pages/pagina1.txt. NO hace push.  
 4.- El usuario 2 crea -en su working directory- la carpeta "public_html" y, luego, -_utilizando **"git mv"**_- mueve los directorios "pages", "js" y "css" a la carpeta recién creada. NO hace push. Entonces hacemos:  
 ~~~
-        git mv pages public_html/pages  
-        git mv css public_html/css  
-        git mv js public_html/js  
+git mv pages public_html/pages  
+git mv css public_html/css  
+git mv js public_html/js  
 ~~~
 5.- Ahora, el usuario 1 cambia el contenido del archivo pages/pagina1.txt y pages/pagina3.txt. Luego, hace un commit y un push.  
 6.- Ahora, el usuario 2, que había movido carpetas a public_html, quiere hacer un push con esos cambios al repo. Antes de ello, tendrá que hacer un pull.  
