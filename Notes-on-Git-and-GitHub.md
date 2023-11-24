@@ -99,7 +99,7 @@ git push origin develop
 
 ---------------------------------------------------------
 
-## Para crear y movernos a otra rama
+## Para crear y movernos a otra rama en el Repo Local
 
 Creamos la rama _nombre_de_rama_ y nos ubicamos en ella para trabajar:
 git checkout -b nombre_de_rama
