@@ -198,6 +198,8 @@ Pienso que la solución podría haber sido que el usuario 1 creara también una 
 
 [Ejemplo en YouTube.](https://www.youtube.com/watch?v=0ErDzT_1yNo) Sin dudas habrá mejores, pero al menos este funciona.
 
+[Otro ejemplo en YouTube](https://www.youtube.com/watch?v=eGEDlVclqcA) Este ejempo nos permite crear una rama en GitHub, y luego con GitBash usando fetch y checkout, traerla a nuestro repo local para trabajar sobre ella.
+
 
 
 
