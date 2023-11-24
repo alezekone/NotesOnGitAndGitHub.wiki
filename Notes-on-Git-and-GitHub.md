@@ -151,11 +151,12 @@ La idea de esta prueba es la siguiente:
         git mv pages public_html/pages
         git mv css public_html/css
         git mv js public_html/js
-5.- Ahora, el usuario 1 cambia el contenido del archivo pages/pagina1.txt y pages/pagina3.txt. Luego, hace un commit y un push.
-6.- Ahora, el usuario 2, que había movido carpetas a public_html, quiere hacer un push con esos cambios al repo. Antes de ello, tendrá que hacer un pull. (y antes de eso, todavía debe hacer un commit con aquellos movimientos y un cambio en el index.html del raíz). Veamos:
-        6.1 git add .    ---> Ok
-        6.2 git commit   ---> Ok
-        6.3 git pull     ---> CONFLICT
+5.- Ahora, el usuario 1 cambia el contenido del archivo pages/pagina1.txt y pages/pagina3.txt. Luego, hace un commit y un push.  
+6.- Ahora, el usuario 2, que había movido carpetas a public_html, quiere hacer un push con esos cambios al repo. Antes de ello, tendrá que hacer un pull.  
+ (y antes de eso, todavía debe hacer un commit con aquellos movimientos y un cambio en el index.html del raíz). Veamos:  
+        6.1 git add .    ---> Ok  
+        6.2 git commit   ---> Ok  
+        6.3 git pull     ---> CONFLICT  
 
 
 > CONFLICT (modify/delete): pages/pagina1.txt deleted in HEAD and modified in 2fd74b920506e0c1a6ceab19b39e98bdd93d5125.
