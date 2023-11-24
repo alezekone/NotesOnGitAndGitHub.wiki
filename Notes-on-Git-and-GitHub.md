@@ -178,7 +178,16 @@ Merge branch 'main' of https://github.com/alezekone/NotesOnGitAndGitHub
 \#      pages/pagina3.txt  
 ~~~ 
 
-        
+Bueno, solucioné el conflicto de un modo que no me convence, pero bueh. Hice lo siguiente:  
+git add pages/pagina1.txt  
+git add pages/pagina3.txt  
+
+Luego de lo anterior, quedaron los archivos que el usuario 1 modificó en pages/pagina1.txt y pages/pagina3.txt.  
+Y luego:  
+git commit -m "Se solucionó el conflicto sumando ambos archivos".  
+
+Pienso que la solución podría haber sido que el usuario 1 mueva creara también una carpeta public_html e hiciera un git mv de los archivos en cuestión hacia ella. Luego, seguramente habría también conflictos, pero se solucionan editando el archivo que queda y resolviendo el conflicto en ese lugar. Veré y anotaré solo las conclusiones.  
+
 
 
 
