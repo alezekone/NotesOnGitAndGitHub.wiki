@@ -98,6 +98,17 @@ git switch develop
 git push origin develop
 
 ---------------------------------------------------------
+## Git Flow Workflow
+
+Es interesante saber como se trabaja con ramas y cuál es la convención para nombrarlas. Para ello, se puede buscar en google "git flow naming".
+
+El mejor recurso para entender esto sería: [este](https://leanpub.com/git-flow/read)
+
+La siguiente es una imagen tomada de este último link, pero hay mucho más allí, todo muy bien ilustrado.
+
+![Gráfico de git workflow](https://leanpub.com/site_images/git-flow/git-flow-nvie.png)
+
+---------------------------------------------------------
 
 ## Para crear y movernos a otra rama
 
