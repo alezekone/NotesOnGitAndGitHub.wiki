@@ -104,9 +104,7 @@ Es interesante saber como se trabaja con ramas y cuál es la convención para no
 
 El mejor recurso para entender esto sería: [este](https://leanpub.com/git-flow/read)
 
-La siguiente es una imagen tomada de este último link, pero hay mucho más allí, todo muy bien ilustrado.
 
-![Gráfico de git workflow](https://leanpub.com/site_images/git-flow/git-flow-nvie.png)
 
 ---------------------------------------------------------
 
@@ -133,12 +131,17 @@ Muy intersante es también la [documentación oficial](https://git-scm.com/docs/
 
 Para conocer las convenciones, googlear "git flow naming".
 Un link super interesante sería [este](https://leanpub.com/git-flow/read), que muestra un gráfico muy, pero muy bueno.
+La siguiente es una imagen tomada de este último link, pero hay mucho más allí, todo muy bien ilustrado.
+
+![Gráfico de git workflow](https://leanpub.com/site_images/git-flow/git-flow-nvie.png)
 
 Las convenciones serán del tipo:
 bugfix/rama_blabla   --> para arreglar un bug en la rama developer.
 hotfix/rama_blabla   --> para arreglar un bug en la rama master (o main).
 feature/rama_blabla   --> para agregar una nueva funcionalidad.
 test/rama_blabla   --> para los tests (auun no me queda del todo claro).
+
+Podemos ver lo anterior en el [minuto 50 del video de la mission 4](https://youtu.be/U0HfMPfS5cI?t=2982) del TP.
 
 De la rama master (o main) dice que es una rama protegida. De la rama develop, dice que es una rama semi-protegida.
 
