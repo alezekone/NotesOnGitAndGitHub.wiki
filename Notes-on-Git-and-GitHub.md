@@ -104,17 +104,17 @@ git push origin develop
 Creamos la rama _nombre_de_rama_ y nos ubicamos en ella para trabajar:
 git checkout -b nombre_de_rama
 
-Una alternativa a lo anterior, pero en dos pasos, sería:
-git branch nombre_de_rama      // Con esto creo la rama nueva.
-git checkout nombre_de_rama    // Con esto me muevo a la nueva rama.
+Una alternativa a lo anterior, pero en dos pasos, sería:  
+git branch nombre_de_rama      // Con esto creo la rama nueva.  
+git checkout nombre_de_rama    // Con esto me muevo a la nueva rama.  
 
-Y qué diferencia hay con "git switch" ???
+Y qué diferencia hay con "git switch" ???  
 
-Con "git checkout SHA"  (Con SHA quiero decir el SHA de un punto en el historial del git) cambiamos a un punto cualquiera en el historial (commit) de git, es decir, que nos solo nos permite movernos a otra rama, sino a cualquier commit !!!
+Con "git checkout SHA"  (Con SHA quiero decir el SHA de un punto en el historial del git) cambiamos a un punto cualquiera en el historial (commit) de git, es decir, que nos solo nos permite movernos a otra rama, sino a cualquier commit !!!  
 
-El siguiente [artículo de FreeCodeCamp](https://www.freecodecamp.org/espanol/news/git-switch-branch-como-cambiar-la-rama-en-git/), especialmente a partir del título "¿Qué es un estado HEAD separada?".
+El siguiente [artículo de FreeCodeCamp](https://www.freecodecamp.org/espanol/news/git-switch-branch-como-cambiar-la-rama-en-git/), especialmente a partir del título "¿Qué es un estado HEAD separada?".  
 
-Muy intersante es también la [documentación oficial](https://git-scm.com/docs/git-switch), en donde se lee: "Switch to a specified branch. The working tree and the index are updated to match the branch. All new commits will be added to the tip of this branch."
+Muy intersante es también la [documentación oficial](https://git-scm.com/docs/git-switch), en donde se lee: "Switch to a specified branch. The working tree and the index are updated to match the branch. All new commits will be added to the tip of this branch."  
 
 -----------------------------------------------------
 
