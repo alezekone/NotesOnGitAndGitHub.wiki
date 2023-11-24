@@ -1,4 +1,4 @@
-**Notes on Git and GitHub**
+# Configuración del cliente**
 
 git config --global user.name "...mi nombre..."
 
