@@ -138,6 +138,7 @@ Es interesante leer [este](https://docs.github.com/es/repositories/working-with-
 
 La idea de esta prueba es la siguiente:  
 1.- El usuario 1 crear una estructura de directorio con archivos así:  
+~~~
         index.html  
         css/estilos.txt (sí, sí, ".txt", no importa, es una prueba)  
         js/indexjs.txt  
@@ -145,6 +146,7 @@ La idea de esta prueba es la siguiente:
         pages/pagina2.txt  
         pages/pagina3.txt  
         readme.md  
+~~~
 2.- El usuario 2 clona este repo. Ahora ambos usuarios tienen el mismo contenido.  
 3.- El usuario 1 modifica -en su working directory- el contenido del archivo pages/pagina1.txt. NO hace push.  
 4.- El usuario 2 crea -en su working directory- la carpeta "public_html" y, luego, -_utilizando **"git mv"**_- mueve los directorios "pages", "js" y "css" a la carpeta recién creada. NO hace push. Entonces hacemos:  
