@@ -200,7 +200,7 @@ Pienso que la solución podría haber sido que el usuario 1 creara también una 
 
 [Otro ejemplo en YouTube](https://www.youtube.com/watch?v=eGEDlVclqcA) Este ejempo nos permite crear una rama en GitHub, y luego con GitBash usando fetch y checkout, traerla a nuestro repo local para trabajar sobre ella.
 
-[Otro de YouTube](https://www.youtube.com/watch?v=_1IgkSx4pjQ) En este ejemplo, vemos cómo eliminar ramas en los repos local y remoto de forma totalmente independiente.
+[Otro de YouTube](https://www.youtube.com/watch?v=_1IgkSx4pjQ) En este ejemplo, vemos cómo eliminar ramas en los repos local y remoto de forma totalmente independiente, actuando en ambos casos con GitHub exclusivamente.
 
 
 
