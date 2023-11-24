@@ -105,7 +105,7 @@ git branch     ---> Muestra ramas del repo local.
 git branch -r  ---> Muestra ramas del repo remoto.  
 git branch -a  ---> Muestra ramas del repo local y el remoto.  
 ~~~
-_*Creamos*_ la rama _nombre_de_rama_ _*y nos ubicamos*_ en ella para trabajar:   
+**Creamos** la rama _nombre_de_rama_ **y nos ubicamos** en ella para trabajar:   
 ~~~
 git checkout -b nombre_de_rama
 ~~~
