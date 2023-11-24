@@ -105,13 +105,15 @@ git branch     ---> Muestra ramas del repo local.
 git branch -r  ---> Muestra ramas del repo remoto.  
 git branch -a  ---> Muestra ramas del repo local y el remoto.  
 ~~~
-Creamos la rama _nombre_de_rama_ y nos ubicamos en ella para trabajar:
+Creamos la rama _nombre_de_rama_ y nos ubicamos en ella para trabajar:   
+~~~
 git checkout -b nombre_de_rama
-
+~~~
 Una alternativa a lo anterior, pero en dos pasos, sería:  
-git branch nombre_de_rama      // Con esto creo la rama nueva.  
-git checkout nombre_de_rama    // Con esto me muevo a la nueva rama.  
-
+~~~
+git branch nombre_de_rama     --->  Con esto creo la rama nueva.  
+git checkout nombre_de_rama   --->  Con esto me muevo a la nueva rama.  
+~~~
 Y qué diferencia hay con "git switch" ???  
 
 Con "git checkout SHA"  (Con SHA quiero decir el SHA de un punto en el historial del git) cambiamos a un punto cualquiera en el historial (commit) de git, es decir, que nos solo nos permite movernos a otra rama, sino a cualquier commit !!!  
