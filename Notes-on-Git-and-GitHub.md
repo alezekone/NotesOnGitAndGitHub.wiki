@@ -174,8 +174,8 @@ La idea de esta prueba es la siguiente:
 > Merge branch 'main' of https://github.com/alezekone/NotesOnGitAndGitHub
 >         
 > \# Conflicts:
-> '#	pages/pagina1.txt
-> #	pages/pagina3.txt
+> \#	pages/pagina1.txt
+> \#	pages/pagina3.txt
 
 
         
